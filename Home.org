@@ -1,3 +1,5 @@
+[[https://raw.githubusercontent.com/OreCruncher/Restructured/master/docs/images/sample.png][]]
+
 ###Introduction
 
 Restructured uses schematics produced by tools like WorldEdit in order to enhance village and world generation.  The installation package includes the Restructured jar as well as some schematics and configuration to get you started.
