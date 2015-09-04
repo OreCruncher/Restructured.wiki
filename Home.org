@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/OreCruncher/Restructured/master/docs/images/sample.png][Sample]]
+[[https://raw.githubusercontent.com/OreCruncher/Restructured/master/docs/images/sample.png]]
 
 ###Introduction
 
