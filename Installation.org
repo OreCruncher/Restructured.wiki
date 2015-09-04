@@ -1,0 +1,9 @@
+The mod is supported on Oracle Java 7 and 8. If you use another brand of JRE your experience may vary.
+
+Restructured is built using Forge 10.13.4.1448. It is the recommended Forge build at the time of this writing. Some players have used later versions of Forge with success, but your experience may vary.
+
+Installation of Restructured is pretty straight forward:
+
+1. Download the zip package from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page.
+2. Open the zip, and copy the contents into the ./minecraft directory of your Minecraft installation.
+3. Start and enjoy :)
