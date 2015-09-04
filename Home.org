@@ -6,14 +6,6 @@ Restructured uses schematics produced by tools like WorldEdit in order to enhanc
 
 Restructured is designed so that it can be a server side mod.  This will allow servers that use mainstream modpacks to enhance their world with additional world gen without requiring their players to install a one off mod.  Restructured can also be included in modpacks so that modpack authors can provide additional content.
 
-*** Installation
-
-1.  Download the zip package from the file download section.
-
-2.  Open the zip, and copy the contents into the ./minecraft directory of your Minecraft installation.
-
-3.  Start and enjoy :) 
-
 *** Use
 
 The mod uses the information in the ./config/restructured/schematics/schematics.cfg file to govern how it operates.  The information in the config file directs the mod to include a schematic as a village structure, world gen feature, or both.  Also, it instructs the mod how to populate blocks such as spawners and chests. 
