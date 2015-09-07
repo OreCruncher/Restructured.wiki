@@ -4,6 +4,6 @@ Restructured is built using Forge 10.13.4.1448. It is the recommended Forge buil
 
 Installation of Restructured is pretty straight forward:
 
-1. Download the zip package from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page.
-2. Open the zip, and copy the contents into the ./minecraft directory of your Minecraft installation.
+1. Download the Restructured jar file from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page and place it into the =./minecraft/mods= folder.
+2. Download the associated SchematicPack file and extract the contents into the =./minecraft= folder.
 3. Start and enjoy :)
