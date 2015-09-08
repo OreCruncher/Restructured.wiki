@@ -1,7 +1,7 @@
 Creating a schematic for Restructured is pretty straight forward:
 
 1. Go into Minecraft Creative Mode and build the structure using Vanilla blocks and items.
-2. Save the build using a tool like World Edit.
+2. Save the build using a tool like [[http://minecraft.curseforge.com/mc-mods/225608-worldedit][World Edit]].
 
 **** Building the Structure
 
@@ -11,8 +11,8 @@ For best portability between modpacks stick to the Vanilla Minecraft blocks and 
 
 Avoid using expensive blocks, like gold and diamond.  These blocks can and will impact gameplay to a large extent.
 
-You can place entities in the build.  Entities include mobs (zombies, chickens, cows, etc.) as well as objects (item frames, mine carts, etc.).  Not all schematic capture tools will record these mobs into the schematic, but some will (such as WorldEdit).
+You can place entities in the build.  Entities include mobs (zombies, chickens, cows, etc.) as well as objects (item frames, mine carts, etc.).  Not all schematic capture tools will record these mobs into the schematic, but some will (such as [[http://minecraft.curseforge.com/mc-mods/225608-worldedit][WorldEdit]]).
+
+Items can be placed in chests.  Make sure that these items are vanilla because problems could arise with modded items.
 
 There is no real cap to the size of a structure.  Make sure that you check out the structure in a game world to make sure it "fits" reasonably well, especially if it is part of village generation.
-
-**** Saving the Structure
