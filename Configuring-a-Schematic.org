@@ -70,3 +70,21 @@ swineherd {
 |suppressEgg|Monster egg blocks are removed and replaced with their mundane counterparts.|
 |randomCrops|Crops planted on farm blocks will be randomized based rather than directly transcribed from the schematic.  When randomized the planted crops could included modded crops.|
 |------+-------|
+
+**** Chests.cfg
+This file contains a set of weight tables that are created using the ChestHook mechanism of Minecraft.  If you are not familiar with weight tables I suggest you spend some time searching the internet.
+
+#+BEGIN_EXAMPLE
+swineherdChest {
+    "minecraft:porkchop"=1,4,10
+    "minecraft:carrot"=1,4,10
+    "minecraft:leather_boots"=1,1,5
+    "minecraft:wooden_hoe"=1,1,5
+}
+#+END_EXAMPLE
+
+Each table is named (e.g. *swineherdChest*) and will have a =ChestHook= entry created within the Minecraft data space.  Each entry in the list will have a weighted entry created in the =ChestHook= profile.
+
+An entry has a specific format.  The quoted string before the *=* matches a item name within the Minecraft configuration.  The items are not limited to just Minecraft items - you could include items from other mods.  However, if this is done the schematic is pretty much tied to packs that have that item defined.
+
+The information after the *=* tells how many items to generate, and the relative weight for selection.  For example, "minecraft:porkchop" has a relative weight of 10 to generate, and if selected will have 1-4 items generated.
