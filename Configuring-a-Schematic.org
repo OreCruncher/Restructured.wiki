@@ -48,3 +48,25 @@ swineherd {
     I:worldWeight=0
 }
 #+END_EXAMPLE
+
++ *swineherd* - root name of the schematic file as found in the =schematics= folder.
++ *biomeList* and *biomeListAsBlackList* - Controls what biomes the structure can spawn in.  This only applies if *worldWeight* is greater than 0.
++ *chestContents* - the possible content of the chest based on the associated entry in =chests.cfg=.
++ *chestContentCount* - the number of selections that are to be made from the *chestContents* item list when filling a chest with loot.  This applies to each chest in the schematic.
++ *dimensionList* and *dimensionListAsBlackList* - controls what dimensions the structure can spawn in.  This only applies if *worldWeight* is greater than 0.
++ *generationOptions* - list of options to apply when generating the structure.  Table of options can be found below.
++ *groundOffset* - Y value adjustment when generating the structure.  The default value assumes the schematic includes the blocks under the "players" feet.  This is provided so that elevation can be tweaked when using schematics that are provided for other purposes.
++ *limit* - The maximum number of structures of the given type that will be generated per village.
++ *spawnerEnableChance* - The chance a spawner within the schematic will be placed during world generation in terms of a percentage.  If the generation logic determines the spawner will not be placed it uses an air block instead.
++ *villageWeight* - The relative weight the schematic will have when the generation logic randomly selects a structure to place.  The higher the weight the more common the structure.
++ *villagerCount* - The number of villagers to generate for this structure.  Spawn location of the villagers will be in the center of the structure at ground level.
++ *villagerProfession* - Profession of the villagers that are generated.  This determines the trades that will be available to a player.
++ *worldWeight* - Similar to *villageWeight*, this determines the relative weight of the structure when world gen decides to place a structure in the wild.  0 means that the structure is not eligible for world generation.  It is possible to have a structure eligible for both village as well as world generation.
+
+**** generationOptions
+|Option|Comment|
+|------+-------|
+|suppressFire|All sources of burning are removed during generation.  This includes lava as well as fire blocks.|
+|suppressEgg|Monster egg blocks are removed and replaced with their mundane counterparts.|
+|randomCrops|Crops planted on farm blocks will be randomized based rather than directly transcribed from the schematic.  When randomized the planted crops could included modded crops.|
+|------+-------|
