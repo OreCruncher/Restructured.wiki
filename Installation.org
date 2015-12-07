@@ -19,6 +19,8 @@ The process of installation is being simplified a great deal.  The standard sche
 
 The configuration directory is different and the process of installing is different between an existing install and a brand new install.
 
+If you have customized your Restructured configuration please see [[https://github.com/OreCruncher/Restructured/wiki/Creating-a-Schematic-Pack][Creating a Schematic Pack]].  It is recommended that you collect your changes into a Pack for deployment.
+
 *Brand New*
 
 1. Download the Restructured jar file from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page and place it into the =./minecraft/mods= folder.
