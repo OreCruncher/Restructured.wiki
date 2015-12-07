@@ -16,7 +16,7 @@ To test out the pack:
 3. Start Minecraft and everything should be wired in.
 
 NOTES:
-+ Avoid putting version data in the name of the schematic pack ZIP file.  The name of the ZIP is used by Restructured to create a "name space" to avoid name collisions with other packs.  By putting version info in the name it will cause Restructured to create new configuration entries in the global configs.
++ Avoid putting version data in the name of the schematic pack ZIP file.  The name of the ZIP is used by Restructured to create a "name space" to avoid name collisions with other packs.  By putting version info in the name it will cause Restructured to create new configuration entries in the global configs every time the name changes.
 + If a schematic will use one of the general chest loot tables to populate a chest, such as "villageBlacksmith", prefix the string with a caret ("^").  This will let restructured know that the string is to be interpreted as-is without applying a namespace modifier.
 + Use the flat world type to test your schematics.  Villages spawn frequently as well as general world gen items.
 + Be careful with =chests.cfg= and =schematics.cfg=.  You do not want to fold config files that have been populated with data from other schematic packs.
