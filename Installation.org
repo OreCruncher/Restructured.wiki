@@ -15,7 +15,7 @@ Notes:
 + Schematic Packs can be provided by other authors.  If you have one of those available feel free to use it.
 
 *** 1.0.3.0BETA+
-The process of installation is being simplified a great deal.  The standard schematic pack is embedded in the Restructured jar file and will automatically be extracted if the mod detects that there are no other packs or schematics installed.
+The process of installation is being simplified a great deal.  The standard schematic pack is embedded in the Restructured jar file and will automatically be extracted if the mod detects that there are no other packs *or* schematics installed.
 
 The configuration directory is different and the process of installing is different between an existing install and a brand new install.
 
@@ -37,3 +37,5 @@ If you have customized your Restructured configuration please see [[https://gith
 *Adding Additional Schematic Packs*
 
 Additional Schematic Packs can be simply installed.  Just download the Schematic Pack ZIP file and drop it into the =./minecraft/config/restructured= directory.  Restructured will automatically incorporate the content into it's configuration.  There is no limit to the number of packs you can use.
+
+It is possible to drop schematic files into the =./minecraft/config/restructured= directory.  Restructured will detect these schematics and incorporate them into the configuration.  This is OK for a small handful of schematics.  However, if there is a large collection of schematics it is recommended that they be placed into a [[https://github.com/OreCruncher/Restructured/wiki/Creating-a-Schematic-Pack][Schematic Pack]] for ease of management and deployment.
