@@ -1,3 +1,5 @@
+NOTE: The installation upgrade process is different with 1.0.3.0BETA+.  See the necessary information below.
+
 The mod is supported on Oracle Java 7 and 8. If you use another brand of JRE your experience may vary.
 
 Restructured is built using Forge 10.13.4.1448. It is the recommended Forge build at the time of this writing. Some players have used later versions of Forge with success, but your experience may vary.
