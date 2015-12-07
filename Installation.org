@@ -31,3 +31,6 @@ The configuration directory is different and the process of installing is differ
 3. Remove the old Restructured jar file from =./minecraft/mods=.
 4. Download the Restructured jar file from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page and place it into the =./minecraft/mods= folder.
 5. Start and enjoy.
+
+*Adding Additional Schematic Packs*
+Additional Schematic Packs can be simply installed.  Just download the Schematic Pack ZIP file and drop it into the =./minecraft/config/restructured= directory.  Restructured will automatically incorporate the content into it's configuration.
