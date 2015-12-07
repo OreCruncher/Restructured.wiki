@@ -12,7 +12,7 @@ Notes:
 + If you have a schematic pack already installed you do not have to update if you just want to update the jar file.
 + Schematic Packs can be provided by other authors.  If you have one of those available feel free to use it.
 
-### 1.0.3.0BETA+
+###1.0.3.0BETA+
 The process of installation is being simplified a great deal.  The standard schematic pack is embedded in the Restructured jar file and will automatically be extracted if the mod detects that there are no other packs or schematics installed.
 
 The configuration directory is different and the process of installing is different between an existing install and a brand new install.
