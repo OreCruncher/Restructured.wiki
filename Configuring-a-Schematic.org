@@ -1,3 +1,5 @@
+NOTE: The process of configuring a schematic is different starting with 1.0.3.0BETA.  See the appropriate information below.
+
 Once you have created a schematic and placed it into the =./minecraft/config/restructured/schematics= folder you need to start your client once so that entries in the =schematic.cfg= can be created.  You can then edit the =schematics.cfg= and adjust the settings for the schematic.
 
 **** Schematic.cfg
@@ -88,3 +90,8 @@ Each table is named (e.g. *swineherdChest*) and will have a =ChestHook= entry cr
 An entry has a specific format.  The quoted string before the *=* matches a item name within the Minecraft configuration.  The items are not limited to just Minecraft items - you could include items from other mods.  However, if this is done the schematic is pretty much tied to packs that have that item defined.
 
 The information after the *=* tells how many items to generate, and the relative weight for selection.  For example, "minecraft:porkchop" has a relative weight of 10 to generate, and if selected will have 1-4 items generated.  "minecraft:wooden_hoe" has a relative weight of 5 for selection, and will only have 1 item generated.
+
+*** 1.0.3.0BETA+
+Starting with this release the preferred method of installing schematics is via a Schematic Pack.  A Schematic Pack is a zip file containing a collection of schematics as well as default =schematics.cfg= and =chests.cfg= files for those schematics.  As a regular user all you would have to do is drop the Schematic Pack ZIP file into the =./minecraft/config/restructured= directory and start up Minecraft.
+
+For those wishing to make their own Schematic Packs please see this page.
