@@ -36,4 +36,4 @@ If you have customized your Restructured configuration please see [[https://gith
 
 *Adding Additional Schematic Packs*
 
-Additional Schematic Packs can be simply installed.  Just download the Schematic Pack ZIP file and drop it into the =./minecraft/config/restructured= directory.  Restructured will automatically incorporate the content into it's configuration.
+Additional Schematic Packs can be simply installed.  Just download the Schematic Pack ZIP file and drop it into the =./minecraft/config/restructured= directory.  Restructured will automatically incorporate the content into it's configuration.  There is no limit to the number of packs you can use.
