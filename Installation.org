@@ -33,4 +33,5 @@ The configuration directory is different and the process of installing is differ
 5. Start and enjoy.
 
 *Adding Additional Schematic Packs*
+
 Additional Schematic Packs can be simply installed.  Just download the Schematic Pack ZIP file and drop it into the =./minecraft/config/restructured= directory.  Restructured will automatically incorporate the content into it's configuration.
