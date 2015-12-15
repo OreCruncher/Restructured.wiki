@@ -1,5 +1,3 @@
-NOTE: The installation upgrade process is different with 1.0.3.0BETA+.  See the necessary information below.
-
 The mod is supported on Oracle Java 7 and 8. If you use another brand of JRE your experience may vary.
 
 Restructured is built using Forge 10.13.4.1448. It is the recommended Forge build at the time of this writing. Some players have used later versions of Forge with success, but your experience may vary.
@@ -7,35 +5,23 @@ Restructured is built using Forge 10.13.4.1448. It is the recommended Forge buil
 Installation of Restructured is pretty straight forward:
 
 1. Download the Restructured jar file from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page and place it into the =./minecraft/mods= folder.
-2. Download the associated SchematicPack file and extract the contents into the =./minecraft= folder.
-3. Start and enjoy :)
+2. Start and enjoy :)
 
-Notes:
-+ If you have a schematic pack already installed you do not have to update if you just want to update the jar file.
-+ Schematic Packs can be provided by other authors.  If you have one of those available feel free to use it.
+*** Installing Schematic Packs
+Additional Schematic Packs can be simply installed.  Just download the Schematic Pack ZIP file and drop it into the =./minecraft/config/restructured= directory.  Restructured will automatically incorporate the content into it's configuration.  There is no limit to the number of packs you can use.
 
-*** 1.0.3.0BETA+
+It is possible to drop schematic files into the =./minecraft/config/restructured= directory.  Restructured will detect these schematics and incorporate them into the configuration.  This is OK for a small handful of schematics.  However, if there is a large collection of schematics it is recommended that they be placed into a [[https://github.com/OreCruncher/Restructured/wiki/Creating-a-Schematic-Pack][Schematic Pack]] for ease of management and deployment.
+
+*** Upgrading from version prior to v1.0.3.0BETA
 The process of installation is being simplified a great deal.  The standard schematic pack is embedded in the Restructured jar file and will automatically be extracted if the mod detects that there are no other packs *or* schematics installed.
 
 The configuration directory is different and the process of installing is different between an existing install and a brand new install.
 
 If you have customized your Restructured configuration please see [[https://github.com/OreCruncher/Restructured/wiki/Creating-a-Schematic-Pack][Creating a Schematic Pack]].  It is recommended that you collect your changes into a Pack for deployment.
 
-*Brand New*
-
-1. Download the Restructured jar file from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page and place it into the =./minecraft/mods= folder.
-2. Start and enjoy.
-
-*Upgrade Existing*
-
+Upgrade steps:
 1. Backup your Minecraft configuration in case something gets fat fingered.
 2. Remove the =./minecraft/config/restructured= directory from your Minecraft configuration.
 3. Remove the old Restructured jar file from =./minecraft/mods=.
 4. Download the Restructured jar file from the Restructured [[http://minecraft.curseforge.com/mc-mods/230570-restructured][CurseForge]] project page and place it into the =./minecraft/mods= folder.
 5. Start and enjoy.
-
-*Adding Additional Schematic Packs*
-
-Additional Schematic Packs can be simply installed.  Just download the Schematic Pack ZIP file and drop it into the =./minecraft/config/restructured= directory.  Restructured will automatically incorporate the content into it's configuration.  There is no limit to the number of packs you can use.
-
-It is possible to drop schematic files into the =./minecraft/config/restructured= directory.  Restructured will detect these schematics and incorporate them into the configuration.  This is OK for a small handful of schematics.  However, if there is a large collection of schematics it is recommended that they be placed into a [[https://github.com/OreCruncher/Restructured/wiki/Creating-a-Schematic-Pack][Schematic Pack]] for ease of management and deployment.
