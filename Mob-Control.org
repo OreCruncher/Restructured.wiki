@@ -38,3 +38,12 @@ mobcontrol {
 + Water Critters - Squids
 
 Restructured does not attempt to classify mobs, it uses whatever has been configured.  Mod authors will need to ensure their mobs are properly classified.
+
+By default the configuration will use whatever Minecraft currently allows.  For 1.7.10 the various Vanilla defined factors are:
+
+|-------------+----------|
+|Creature Type|Factor|Derives From|
+|Ambient|15|EntityAmbientCreature|
+|Creature|10|EntityAnimal|
+|Monster|70|IMob|
+|Water Creature|5|EntityWaterMob|
