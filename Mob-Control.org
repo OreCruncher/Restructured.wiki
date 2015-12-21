@@ -47,3 +47,5 @@ By default the configuration will use whatever Minecraft currently allows.  For 
 |Creature|10|EntityAnimal|
 |Monster|70|IMob|
 |Water Creature|5|EntityWaterMob|
+
+These factors affect the maximum quantity of the different creature types the mob spawning algorithm will allow for all loaded an active chunks within a range round a player (roughly 17x17 chunks around a player).  Increasing a factor allows for a higher quantity, while lowering reduces the quantity.  The spawning algorithm uses some voodoo math so it is not easy to come up with a precise number.  As a guiding rule doubling the factor will double the quantity.
