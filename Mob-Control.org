@@ -44,3 +44,8 @@ By default the configuration will use whatever Minecraft currently allows.  For 
 |Water Creature|5|EntityWaterMob|Squids|
 
 These factors affect the maximum quantity of the different creature types the mob spawning algorithm will allow for all loaded an active chunks within a range round a player (roughly 17x17 chunks around a player).  Increasing a factor allows for a higher quantity, while lowering reduces the quantity.  The spawning algorithm uses some voodoo math so it is not easy to come up with a precise number.  As a guiding rule doubling the factor will double the quantity.
+
+It's worth pointing out that there are two times when Minecraft does mob spawning:
+
++ Per world tick Minecraft evaluates the quantity of the various mobs and attempts to spawn additional entities based on rules (proximity to player, quantity caps, etc.)  The above factors influence this process.
++ Initial chunk generation.  Entities are specially spawned during chunk generation and the factors do not apply.  It is possible to set the spawn factor to zero and prevent a class of mob from spawning during the world tick, but it will not prevent it during chunk generation.
