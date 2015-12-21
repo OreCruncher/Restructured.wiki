@@ -32,20 +32,15 @@ mobcontrol {
 }
 #+END_EXAMPLE
 
-+ Ambient - Things like Bats.
-+ Animals - Pigs, sheep, chickens, cows, etc.
-+ Monsters - Zombies, Skeletons, etc.
-+ Water Critters - Squids
-
 Restructured does not attempt to classify mobs, it uses whatever has been configured.  Mod authors will need to ensure their mobs are properly classified.
 
 By default the configuration will use whatever Minecraft currently allows.  For 1.7.10 the various Vanilla defined factors are:
 
 |-------------+----------|
-|Creature Type|Factor|Derives From|
-|Ambient|15|EntityAmbientCreature|
-|Creature|10|EntityAnimal|
-|Monster|70|IMob|
-|Water Creature|5|EntityWaterMob|
+|Creature Type|Factor|Derives From|Examples|
+|Ambient|15|EntityAmbientCreature|Bats|
+|Creature|10|EntityAnimal|Pigs, sheep, etc.|
+|Monster|70|IMob|Zombies, skeletons, etc.|
+|Water Creature|5|EntityWaterMob|Squids|
 
 These factors affect the maximum quantity of the different creature types the mob spawning algorithm will allow for all loaded an active chunks within a range round a player (roughly 17x17 chunks around a player).  Increasing a factor allows for a higher quantity, while lowering reduces the quantity.  The spawning algorithm uses some voodoo math so it is not easy to come up with a precise number.  As a guiding rule doubling the factor will double the quantity.
