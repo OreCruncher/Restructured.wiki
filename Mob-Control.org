@@ -1,0 +1,40 @@
+*Applies to v1.0.4.0BETA+*
+
+New configuration options are available in the =restructured.cfg= that allows a modpack author/server administrator control over some aspects of mob spawning and behavior:
+
+*Block Enderman Griefing and Creeper Block Destruction*
+#+BEGIN_EXAMPLE
+mobcontrol {
+    # Prevent block destruction due to Creeper explosions [default: false]
+    B:"Block Creeper Explosion"=false
+
+    # Prevent Enderman from picking up blocks [default: false]
+    B:"Block Enderman Griefing"=false
+}
+#+END_EXAMPLE
+
+*Adjust Quantity of Mob Spawns*
+#+BEGIN_EXAMPLE
+mobcontrol {
+    spawn {
+        # Spawn factor for ambient creatures (0 use Vanilla) [range: 0 ~ 2147483647, default: 0]
+        I:Ambient=0
+
+        # Spawn factor for animals (0 use Vanilla) [range: 0 ~ 2147483647, default: 0]
+        I:Animals=0
+
+        # Spawn factor for monsters (0 use Vanilla) [range: 0 ~ 2147483647, default: 0]
+        I:Monsters=2048
+
+        # Spawn factor for water creatures - GO SQUIDS! (0 use Vanilla) [range: 0 ~ 2147483647, default: 0]
+        I:"Water Critters"=0
+    }
+}
+#+END_EXAMPLE
+
++ Ambient - Things like Bats.
++ Animals - Pigs, sheep, chickens, cows, etc.
++ Monsters - Zombies, Skeletons, etc.
++ Water Critters - Squids
+
+Restructured does not attempt to classify mobs, it uses whatever has been configured.  Mod authors will need to ensure their mobs are properly classified.
