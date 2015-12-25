@@ -1,6 +1,6 @@
 New configuration options are available in the =restructured.cfg= that allows a modpack author/server administrator control over some aspects of mob spawning and behavior:
 
-*Block Enderman Griefing and Creeper Block Destruction*
+*Block Destruction/Griefing and Mob Spawning*
 #+BEGIN_EXAMPLE
 mobcontrol {
     # Prevent block destruction due to Creeper explosions [default: false]
